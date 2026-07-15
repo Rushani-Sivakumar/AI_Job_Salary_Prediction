@@ -23,7 +23,7 @@ and compared across multiple regression models.
 
 ## Tech stack
 
-Python, Pandas, Scikit-learn, Streamlit, Joblib, Matplotlib, Seaborn
+Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
 ## Author
 
